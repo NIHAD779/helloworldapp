@@ -21,4 +21,5 @@ dependencyResolutionManagement {
 
 rootProject.name = "hello world"
 include(":app")
+include(":textextractor")
  
